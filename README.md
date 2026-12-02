@@ -1,90 +1,188 @@
-<h1 align="center">Hi 👋, I'm Edinson</h1>
-<h3 align="center">Software Developer, Blockchain Developer</h3>
-	
-<p align="center"> 
-	<a align="center" href="https://www.bit256.io/"><img src="https://img.shields.io/badge/bit256.io-website-lightgrey?style=flat-square&logo=Accenture"/></a>
-</p>
 
-- 👨‍💻 Some of my projects are available at [github](https://github.com/edinsoncs?tab=repositories)
+<!-- EDINSON CARRANZA / SYSTEM 2027 -->
 
-- 💬 Ask me about **Javascript** and **Serverless**
+<div align="center">
 
-- 📫 How to reach me **edinsoncode@gmail.com**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080b10,50:102a2a,100:080b10&height=220&section=header&text=EDINSON%20CARRANZA&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ENGINEERING%20THE%20INTELLIGENCE%20ERA&descSize=13&descAlignY=58"/>
 
-
-<br>
-
-
-### ⚙️ &nbsp;GitHub Analytics
-
-<p align="left">
 <a href="https://github.com/edinsoncs">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=edinsoncs&show_icons=true&theme=react&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=edinsoncs&layout=compact&langs_count=8&theme=react"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=5EEAD4&center=true&vCenter=true&width=600&lines=Software+Engineer;AI+Engineer+%26+Solo+Founder;Blockchain+Developer;Building+Autonomous+Systems;Initializing+2027..." />
 </a>
-</p>
 
-### 🤝🏻 &nbsp;Connect with Me
-
-<p>
-
-<a href="https://linkedin.com/in/edinsoncarranza"><img src="https://img.shields.io/badge/-edinsoncarranza-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:edinsoncode@gmail.com"><img src="https://img.shields.io/badge/-edinsoncode@gmail.com-026dbd?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://twitter.com/edinsoncode"><img src="https://img.shields.io/badge/-@edinsoncode-1877F2?style=flat&logo=Twitter&logoColor=white"/></a>
-<a href="https://t.me/eddydex"><img src="https://img.shields.io/badge/-@eddydex-32aade?style=flat&logo=Telegram&logoColor=white"/></a>
-</p>
-
-
-
-<br>
-<br>
-<br>
-<br>
-
-
-	
-### 🛠 &nbsp;Languages and Tools
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=for-the-badge&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
-![Nodejs](https://img.shields.io/badge/-Nodejs-339933?style=for-the-badge&logo=Node.js&logoColor=ffffff)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=ffffff)
-![Vuejs](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=ffffff)
-![Angularjs](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=ffffff)
-![AdonisJS](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=ffffff)
-![Nextjs](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=ffffff)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-<br>
-
-![AWS Amplify](https://img.shields.io/badge/AWS%20Amplify-FF9900?style=for-the-badge&logo=awsamplify&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=ffffff)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/Dynamodb-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/Dynamodb-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![RethinkDB](https://img.shields.io/badge/Dynamodb-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-
-![MYsql](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-<br>
-
-![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=for-the-badge&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=for-the-badge&logo=css3)
-![Less](https://img.shields.io/badge/-Less-274a80?style=for-the-badge&logo=less&logoColor=ffffff)
-![Less](https://img.shields.io/badge/-Less-274a80?style=for-the-badge&logo=less&logoColor=ffffff)
-![ChakraUI](https://img.shields.io/badge/chakraui-319795?style=for-the-badge&logo=chakraui&logoColor=white)
-<br>
-
-![PHP](https://img.shields.io/badge/-HTML5-%23E44D27?style=for-the-badge&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=for-the-badge&logo=css3)
-![Less](https://img.shields.io/badge/-PHP-274a80?style=for-the-badge&logo=less&logoColor=ffffff)
-![Less](https://img.shields.io/badge/-Less-274a80?style=for-the-badge&logo=less&logoColor=ffffff)
-![ChakraUI](https://img.shields.io/badge/chakraui-319795?style=for-the-badge&logo=chakraui&logoColor=white)
-<br>
-
-![Npm](https://img.shields.io/badge/-npm-CB3837?style=for-the-badge&logo=npm)
-![Yarn](https://img.shields.io/badge/-yarn-013047?style=for-the-badge&logo=yarn)
-<br>
-
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![VS Code](http://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=ffffff)
 <br/>
-![Git](https://img.shields.io/badge/-Git-%23F05032?style=for-the-badge&logo=git&logoColor=%23ffffff)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)
+
+![Status](https://img.shields.io/badge/SYSTEM-ONLINE-5EEAD4?style=flat-square&labelColor=080B10)
+![Version](https://img.shields.io/badge/VERSION-2027.01-white?style=flat-square&labelColor=080B10)
+![Focus](https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-5EEAD4?style=flat-square&labelColor=080B10)
+
+</div>
+
+---
+
+### `01` / SYSTEM PROFILE
+
+```yaml
+identity:
+  name: Edinson Carranza
+  role: Software Engineer & Solo Founder
+  specialization:
+    - Artificial Intelligence
+    - Blockchain Engineering
+    - Distributed Systems
+    - Autonomous Software
+
+current_focus:
+  - AI Agents & Agentic Workflows
+  - AI Harness Engineering
+  - LLM Infrastructure
+  - AI Kernels & Memory Systems
+  - Decentralized Intelligence
+
+mission: Build technology that matters.
+status: Always building.
+```
+
+### `02` / ENGINEERING EVOLUTION
+
+```text
+2022 ── Full-Stack Engineering
+  │
+2023 ── Blockchain & Smart Contracts
+  │
+2024 ── Large Language Models
+  │
+2025 ── AI Agents & Agentic Workflows
+  │
+2026 ── Harness Engineering & AI Kernels
+  │
+2027 ── Autonomous Intelligence Systems
+  │
+  └─── THE NEXT FRONTIER
+```
+
+### `03` / CORE TECHNOLOGIES
+
+<div align="center">
+
+**ARTIFICIAL INTELLIGENCE**
+
+<img src="https://img.shields.io/badge/OpenAI-080B10?style=for-the-badge&logo=openai&logoColor=5EEAD4"/>
+<img src="https://img.shields.io/badge/Anthropic-080B10?style=for-the-badge&logo=anthropic&logoColor=5EEAD4"/>
+<img src="https://img.shields.io/badge/Gemini-080B10?style=for-the-badge&logo=googlegemini&logoColor=5EEAD4"/>
+<img src="https://img.shields.io/badge/Hugging_Face-080B10?style=for-the-badge&logo=huggingface&logoColor=5EEAD4"/>
+
+`LLMs` · `RAG` · `MCP` · `AI Agents` · `Memory Systems`
+
+`Model Routing` · `Harness Engineering` · `AI Kernels`
+
+**BLOCKCHAIN & WEB3**
+
+<img src="https://skillicons.dev/icons?i=solidity&theme=dark"/>
+
+<img src="https://img.shields.io/badge/Solana-080B10?style=for-the-badge&logo=solana&logoColor=5EEAD4"/>
+<img src="https://img.shields.io/badge/Ethereum-080B10?style=for-the-badge&logo=ethereum&logoColor=5EEAD4"/>
+<img src="https://img.shields.io/badge/Web3-080B10?style=for-the-badge&logo=web3dotjs&logoColor=5EEAD4"/>
+
+`Smart Contracts` · `DeFi` · `dApps` · `Prediction Markets`
+
+**SOFTWARE ENGINEERING**
+
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,vue,angular,php&theme=dark"/>
+
+**CLOUD & INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=aws,firebase,vercel,linux,git,github&theme=dark"/>
+
+**DATABASES**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,dynamodb&theme=dark"/>
+
+</div>
+
+---
+
+### `04` / BUILDING THE FUTURE
+
+| Project | Domain |
+| :--- | :--- |
+| **Maibrain AI** | AI Memory & Intelligence Infrastructure |
+| **PredictAI** | AI-Powered Prediction Markets |
+| **XBidPro** | Social Intelligence & Creator Economy |
+| **AI Pegas** | Agentic Recruitment & Job Discovery |
+| **Parkantir** | Intelligent Urban Mobility |
+| **PeruWarz** | Browser-Based Gaming |
+
+> Independent products. Global ambitions.
+
+---
+
+### `05` / SYSTEM TELEMETRY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=edinsoncs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=080B10&title_color=5EEAD4&icon_color=5EEAD4&text_color=CBD5E1"/>
+
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=edinsoncs&layout=compact&langs_count=8&hide_border=true&bg_color=080B10&title_color=5EEAD4&text_color=CBD5E1"/>
+
+<img width="98%" src="https://streak-stats.demolab.com?user=edinsoncs&hide_border=true&background=080B10&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+
+</div>
+
+### `06` / CONTRIBUTION ACTIVITY
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=edinsoncs&bg_color=080B10&color=CBD5E1&line=5EEAD4&point=FFFFFF&area=true&area_color=164E46&hide_border=true"/>
+
+---
+
+### `07` / ENGINEERING PHILOSOPHY
+
+```typescript
+const future = {
+  software: "Autonomous",
+  intelligence: "Accessible",
+  infrastructure: "Decentralized",
+  innovation: "Continuous",
+};
+
+while (true) {
+  learn();
+  build();
+  iterate();
+}
+```
+
+---
+
+### `08` / ESTABLISH CONNECTION
+
+<div align="center">
+
+<a href="https://x.com/edinsoncode">
+<img src="https://img.shields.io/badge/X-@edinsoncode-080B10?style=for-the-badge&logo=x&logoColor=5EEAD4"/>
+</a>
+
+<a href="https://linkedin.com/in/edinsoncarranza">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-080B10?style=for-the-badge&logo=linkedin&logoColor=5EEAD4"/>
+</a>
+
+<a href="mailto:edinsoncode@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-080B10?style=for-the-badge&logo=gmail&logoColor=5EEAD4"/>
+</a>
+
+<a href="https://t.me/eddydex">
+<img src="https://img.shields.io/badge/Telegram-Connect-080B10?style=for-the-badge&logo=telegram&logoColor=5EEAD4"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=edinsoncs&color=5EEAD4&style=flat-square&label=PROFILE+VISITORS"/>
+
+<br/><br/>
+
+**THE FUTURE IS NOT PREDICTED. IT IS ENGINEERED.**
+
+`SYSTEM STATUS: ONLINE` · `EST. 2027`
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080b10,50:102a2a,100:080b10&height=100&section=footer"/>
+
+</div>
